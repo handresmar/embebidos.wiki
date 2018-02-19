@@ -19,6 +19,14 @@ El dispositivo poseerá las siguientes características:
 ##  Estado del arte.
 Existen proyectos similares que actualmente tienen productos en el país y se comercializar a precios rasonables.
 ###   BRunKey.
+
+En dispositivo para android
+
+![](http://brunkey.com/images/equipobrunkey.png)
+
+
+
+
 * 
 * 
 *  
