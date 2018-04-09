@@ -1,37 +1,17 @@
 Hugo A. Martínez D. hugamartinezdia@unal.edu.co
 
 #      **PROYECTO EMBEBIDOS**
+
+_“El funcionamiento de las ciudades se mide y se percibe actualmente por la eficiencia y la calidad de los sistemas y redes de transporte en estrecha relación con el modelo de distribución espacial de las funciones y del contexto socioeconómico en que se enmarcan”._
+
+CGN, 2005.
+
  ##  Introducción.
-El hurto de vehículos en Colombia es una problemática que en pocos años a tomado dimensiones exorbitantes. Según un estudio realizado por la Universidad Javeriana, en el primer semestre del año 2017 se reportaron 5.091 hurtos de vehículos en el país [1]; mientras que solo en la ciudad de Bogotá se reportaron 924 motocicletas robadas en el primer cuatrimestre del año 2017 [2].
+Los sistemas masivos de transporte en Colombia son un tema de alta complejidad y un dolor de cabeza para los actores de las vías. Tanto usuarios como operadores enfrentan a diario esta  frenética lucha  que es la movilidad en ciudadades como Bogotá, que tiene en contra la alta demanda, la escacez de rutas, vías y vehículos capacitados para la operación además de la complejidad que resulta la planeación de las rutas debido a mala planeación urbana. El proyecto busca desarrollar un dispositivo para cada vehículo que permita a los operadores de los sistemas de transporte publico controlar la frecuencia de las rutas, llevar una estadística de la demanda, el estado del tráfico y la calidad de manejo por parte de los operadores logísticos.
 
-![](https://genially.blob.core.windows.net/genially/users/59ea2bfd0b9c2210b4a8e627/59ea2c2df9edb70ff4e4150f/59ea2c2df9edb70ff4e41510/134c4e23-7c24-4e57-bd59-1b55f5152ee5.jpg)
-Estadísticas de robos en el país. Tomado de [1].
-
-Es claro que esta problemática afecta a gran parte de la probación del país y como tal se deben tomar acciones conjuntas entre la ciudadanía y el estado.
-
-##  Proyecto.
-El proyecto busca desarrollar un seguro para carros y motos a bajo coste
-El dispositivo poseerá las siguientes características:
-* El vehículo solo encenderá cuando se le aproxime la etiqueta RFID que lo controla.
-* Por medio de una llamada o un mensaje de texto al dispositivo apagará el vehículo en caso de robo.
-* Se podrán recibir mensajes de texto con las coordenadas de la ubicación cuando sean solicitadas.
-
-##  Estado del arte.
-Existen proyectos similares que actualmente tienen productos en el país y se comercializar a precios razonables.
-###   BRunKey.
-
-En dispositivo para Android
-
-![](http://brunkey.com/images/equipobrunkey.png)
+## Proyecto
+El proyecto se tratará de un dispositivo electrónico instalado en cada uno de los buses que integran el sistema. El dispositivo será capaz de comunicarse con las central de gestion que se encargará de vigilar la frecuencia de las rutas, la demanda y el estado del tráfico con el fin de realizar una planeación optima de la operatividad de las rutas
 
 
 
-
-* 
-* 
-*  
-###   
-##  Referencias.
-[1] http://www.eltiempo.com/bogota/informe-sobre-robo-de-carros-en-bogota-en-el-2017-142940.
-
-[2] https://www.elespectador.com/noticias/bogota/hasta-en-la-web-venden-motos-robadas-articulo-696505.
+ 
