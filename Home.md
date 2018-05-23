@@ -12,6 +12,6 @@ Los sistemas masivos de transporte en Colombia son un tema de alta complejidad y
 ## Proyecto
 El proyecto se tratará de un dispositivo electrónico instalado en cada uno de los buses que integran el sistema. El dispositivo será capaz de comunicarse con las central de gestion que se encargará de vigilar la frecuencia de las rutas, la demanda y el estado del tráfico con el fin de realizar una planeación optima de la operatividad de las rutas
 
-
+![](https://pixabay.com/get/eb33b6062af3003ed1534705fb0938c9bd22ffd41cb3164095f5c370ae/street-map-2679271_1920.jpg)
 
  
