@@ -1,6 +1,6 @@
 
 
-El sistema está compuesto por:
+El sistema embebido está compuesto por:
 
 
 ## Módulo GPS
@@ -14,3 +14,7 @@ Es la plataforma que implementa red celular y permite enviar los datos desde el 
 ## Módulo Acelerómetro
 Es el encargado de sensar las frenadas bruscas si éstas ocurren en medio del recorrido
 ![](https://pixabay.com/get/ea31b30e2ef6043ed1534705fb0938c9bd22ffd41cb3164095f7c67da6/zone-30-3421625_1920.jpg)
+## servidor Web
+Es la plataforma a donde llegan los datos captados desde la unidad movil, el servidor web es el encargado de mostrar el estado de los vehículos a lo largo de los recorridos, es la herramienta que le permite a los encargados del centro de control tomas las desiciones y vigilar el correcto funcionamiento de las rutas.
+
+![](https://pixabay.com/get/ea31b1092ef6063ed1534705fb0938c9bd22ffd41cb3164095f8c579a1/cloud-3406627_1920.jpg)
