@@ -1,0 +1,1 @@
+A contiunación se describe la arquitectura del sistema:
