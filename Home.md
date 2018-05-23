@@ -1,9 +1,8 @@
+#      **PROYECTO EMBEBIDOS: GPS Bus Tracker**
 
 J. David Macmahon V. jedmacmahonve@unal.edu.co
 
 Hugo A. Martínez D. hugamartinezdia@unal.edu.co
-
-#      **PROYECTO EMBEBIDOS: GPS Bus Tracker**
 
 _“El funcionamiento de las ciudades se mide y se percibe actualmente por la eficiencia y la calidad de los sistemas y redes de transporte en estrecha relación con el modelo de distribución espacial de las funciones y del contexto socioeconómico en que se enmarcan”._
 
