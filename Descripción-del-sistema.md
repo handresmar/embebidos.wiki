@@ -14,4 +14,4 @@ Es el encargado de sensar las maniobras bruscas realizadas por el operador como 
 ## Servidor Web
 Es la plataforma a donde llegan los datos captados desde la unidad movil, el servidor web es el encargado de mostrar el estado de los vehículos a lo largo de los recorridos, es la herramienta que le permite a los encargados del centro de control tomar las desiciones y vigilar el correcto funcionamiento de las rutas asi como velar por las frecuencias regulares y la oferta apropiada de buses para la ruta.
 
-![](https://pixabay.com/get/ea31b1092ef6063ed1534705fb0938c9bd22ffd41cb3164095f8c579a1/cloud-3406627_1920.jpg)
+![](https://drive.google.com/file/d/178_AAj4FNevqiLTmAnhrao5mTVIDYRgN/view)
