@@ -1,4 +1,4 @@
-El sistema está compuesto por una tarjeta embebida que posee un procesador i.MX283, adicionalmente posee un procesador ARM Cortex M3 encargado de la ejecución de tareas de bajo nivel. Los procesadores se encargan de realizar las tareas haciendo uso de los diferentes módulos responsables de la comunicación y senseo de las varibles externas, éstos se listan a continación:
+El sistema está compuesto por una tarjeta embebida que posee un procesador i.MX283, adicionalmente tiene incorporado un procesador ARM Cortex M3 encargado de la ejecución de tareas de bajo nivel. Los procesadores se encargan de realizar las tareas haciendo uso de los diferentes módulos responsables de la comunicación y senseo de las varibles externas, éstos se listan a continación:
 
 ## Módulo GPS
 
