@@ -1,4 +1,4 @@
-# Arquitectura del sistema
+
 
 El sistema está compuesto por:
 
