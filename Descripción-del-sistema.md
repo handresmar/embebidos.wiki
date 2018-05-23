@@ -3,11 +3,11 @@ El sistema está compuesto por una tarjeta embebida que posee un procesador i.MX
 ## Módulo GPS
 
 Es el encargado de recibir la posición satelital que permitirá al centro de control conocer la ubicación actual de la ruta, lo que permite verificar y vigilar continuidad en el recorrido.
-![](https://drive.google.com/open?id=1U2LcIgF5kAS7ya4y6-HvDcfdmaBMoy9G)
+![](https://drive.google.com/file/d/1U2LcIgF5kAS7ya4y6-HvDcfdmaBMoy9G/view)
 ## Módulo SigFox
 
 Es la plataforma que implementa red celular y permite enviar los datos desde el módulo en cada vehículo al servidor web que es monitoreado por el centro de control
-![](https://drive.google.com/open?id=1DsRM3l-DToOEK41qXzQ-IoFM8CjsJsgi)
+![](https://drive.google.com/file/d/1DsRM3l-DToOEK41qXzQ-IoFM8CjsJsgi/view)
 ## Módulo Acelerómetro
 Es el encargado de sensar las maniobras bruscas realizadas por el operador como frenadas y arrancones, si éstas llegan a ser ejecutadas durante el recorrido, el sistema enviará la información de las mismas, lo que alerta sobre las malas practicas de conducción por parte de alguno de los operadores
 ![](https://pixabay.com/get/ea31b30e2ef6043ed1534705fb0938c9bd22ffd41cb3164095f7c67da6/zone-30-3421625_1920.jpg)
